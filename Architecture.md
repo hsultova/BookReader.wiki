@@ -1,1 +1,1 @@
-![alt tag](BookReader/RelatedMaterials/DbDiagram.PNG)
+![BookReader Database Diagram](https://github.com/hsultova/BookReader/RelatedMaterials/DbDiagram.PNG)
