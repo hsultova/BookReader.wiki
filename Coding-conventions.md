@@ -1,1 +1,1 @@
-Coding conventions
+[Microsoft programming guide](https://docs.microsoft.com/en-us/dotnet/articles/csharp/programming-guide/inside-a-program/coding-conventions)
