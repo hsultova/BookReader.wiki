@@ -5,4 +5,4 @@
 ![BookReader Class Diagram](https://github.com/hsultova/BookReader/blob/master/RelatedMaterials/BookReaderClassDiagram.png)
 
 ### Use Case Diagram
-![BookReader Use Case Diagram](https://github.com/hsultova/BookReader/blob/master/RelatedMaterials/BookReaderUseCaseDiagram.PNG)
+![BookReader Use Case Diagram](https://github.com/hsultova/BookReader/blob/master/RelatedMaterials/BookReaderUseCaseDiagram.png)
